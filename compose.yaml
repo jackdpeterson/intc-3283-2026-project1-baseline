@@ -13,7 +13,7 @@ services:
   # Inbox UI at http://localhost:8025. Bound to loopback because it accepts mail
   # from anyone who can reach it and serves an unauthenticated inbox.
   smtp-tester:
-    image: ghcr.io/sparrowlogic/smtp-tester:0.1.0
+    image: ghcr.io/sparrowlogic/smtp-tester:0.2.0
     restart: no
     ports:
       - "127.0.0.1:1025:1025"   # SMTP
